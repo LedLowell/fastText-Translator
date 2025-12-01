@@ -1,0 +1,10 @@
+.env
+data/
+installers/
+*.pyc
+fastText_util.py
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
