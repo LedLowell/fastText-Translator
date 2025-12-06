@@ -9,5 +9,8 @@ MATH 241 Final Project. Run `main.py` to test it out!
 ### Dependencies
 - Numpy
 - hnswlib Python library
+- Scikit-learn
+- Matplotlib
+- Dotenv
 
 Inspired on the translation example by [Dirkjan Ochtman](https://github.com/djc): [Instant-distance-py](https://github.com/djc/instant-distance/tree/main/instant-distance-py)
