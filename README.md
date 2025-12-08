@@ -12,6 +12,7 @@ MATH 241 Final Project.
 - Scikit-learn
 - Matplotlib
 - Dotenv
+- tqdm
 
 ## Setup
 - Install requirements.
