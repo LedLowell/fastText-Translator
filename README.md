@@ -1,5 +1,5 @@
 # fastText-Translator
-MATH 241 Final Project. Run `main.py` to test it out!
+MATH 241 Final Project.
 
 ## Requirements
 - [Python 3.11.9 or greater](https://www.python.org/downloads/)
