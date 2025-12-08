@@ -11,6 +11,17 @@ from typing import Dict, List, Tuple
 from string import digits, punctuation, whitespace
 
 def build_hnsw_index(index_file_path:str, word_map_file_path:str, id2word_file_path:str) -> None:
+    '''
+    Builds and saves the necessary files to use the fastText Translator.
+    
+    Parameters:
+        index_file_path (str):
+            The path to store the generated index.
+        word_map_file_path (str):
+            The path to store the generated word to embedding map.
+        id2word_file_path (str):
+            The path to store the generated word to embedding map.
+    '''
     #CONSTANTS
     #These depend on calling load_dotenv beforehand.
     DATA_FOLDER:str = os.getenv("DATA_FOLDER", "")
@@ -91,7 +102,10 @@ def build_hnsw_index(index_file_path:str, word_map_file_path:str, id2word_file_p
         pickle.dump(id2word, file)
     print("Done!")
 
-def translate():
+def translate() -> None:
+    '''
+    Loads the fastText Translator, builds its necessary files if they do not exist, and translates inputs from the user.
+    '''
     #CONSTANTS
     load_dotenv() #ENV call.
     MODEL_DIMENSIONS:int = int(os.getenv("MODEL_DIMENSIONS", "0"))
