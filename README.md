@@ -4,7 +4,7 @@ MATH 241 Final Project.
 ## Requirements
 - [Python 3.11.9 or greater](https://www.python.org/downloads/)
 - [Microsoft Visual C++ 14.0 or greater](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-- At least 2 [origin to target(s)] [fastText Aligned Vectors](https://fasttext.cc/docs/en/aligned-vectors.html)
+- Download at least 2 [origin to target(s)] [fastText Aligned Vectors](https://fasttext.cc/docs/en/aligned-vectors.html) (Do not change their names)
 
 ### Dependencies
 - Numpy
