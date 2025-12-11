@@ -3,6 +3,7 @@ data/
 installers/
 *.pyc
 fastText_util.py
+fastTextTranslatorVisualizer.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

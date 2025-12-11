@@ -168,6 +168,7 @@ def translate() -> None:
                 word = input(INPUT_MESSAGE)
                 continue
             
+            print(f"\nThe vector representation for {word} is {embedding}\n")
             vec_to_reduce.append(embedding)
             words_found.append(word)
 
@@ -195,14 +196,21 @@ def translate() -> None:
             #Reduce 300 dimensions to 2 dimensions to plot.
             coordinates:np.ndarray = pca.fit_transform(np.vstack(vec_to_reduce))
 
-            #Plot words.
+            #Plot original word.
             plt.figure(figsize=(8,6))
-            for index in range(len(words_found)):
+            first_word_found:str = words_found[0]
+            x:float = coordinates[0, 0]
+            y:float = coordinates[0, 1]
+            plt.scatter(x, y, c="red", marker="o")
+            plt.text(x+0.01, y+0.01, first_word_found, fontsize=12, fontname="Microsoft YaHei") #Font compatible with Chinese characters.
+
+            #Plot translations.
+            for index in range(1, len(words_found)):
                 word_found:str = words_found[index]
                 x:float = coordinates[index, 0]
                 y:float = coordinates[index, 1]
                 plt.scatter(x, y, c="blue", marker="o")
-                plt.text(x+0.01, y+0.01, word_found, fontsize=9, fontname="Microsoft YaHei") #Font compatible with Chinese characters.
+                plt.text(x+0.01, y+0.01, word_found, fontsize=12, fontname="Microsoft YaHei") #Font compatible with Chinese characters.
 
             plt.title("Word embeddings projected to 2D")
             plt.xlabel("x-coordinate")
