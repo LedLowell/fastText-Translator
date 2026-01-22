@@ -1,5 +1,6 @@
 # fastText-Translator
-MATH 241 Final Project.
+FastText‑based word translator that gives you a 2D representation of how close words from one language are to those of another in the FastText vector space.
+The purpose of this project is to visualize how the meanings of words relate to each other across multiple languages.
 
 ## Requirements
 - [Python 3.11.9 or greater](https://www.python.org/downloads/)
